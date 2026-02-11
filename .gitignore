@@ -1,3 +1,7 @@
-*.xlsx
-*.db
 data/
+.env
+.env.*
+*.csv
+*.db
+*.sql
+*.xlsx
